@@ -9,11 +9,17 @@
   <script src="assets/js/blog-ticker.js" defer></script>
   <style>
     body {
-      --page: #fdfdfe;
-      --ink: #1b2230;
-      --muted: #515c70;
-      --line: #dce2ed;
-      --accent: #2a50a9;
+      --page: #fff;
+      --accent: #4059ad;
+      --blue-grey: #6b9ac4;
+      --aqua: #97d8c4;
+      --gold: #f4b942;
+      --ink: color-mix(in srgb, var(--accent) 44%, black);
+      --muted: color-mix(in srgb, var(--blue-grey) 35%, var(--ink));
+      --line: color-mix(in srgb, var(--blue-grey) 30%, var(--page));
+      --tint: color-mix(in srgb, var(--aqua) 24%, var(--page));
+      --hover-tint: color-mix(in srgb, var(--aqua) 44%, var(--page));
+      --link-underline: color-mix(in srgb, var(--blue-grey) 75%, var(--accent));
       --width: 59rem;
       --mark-radius: 0.35rem;
       --mark-size: 3rem;
@@ -31,18 +37,13 @@
       letter-spacing: -0.035em;
     }
     .identity-links {
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: space-between;
-      gap: 0 1.25rem;
       margin-top: 1.15rem;
       padding-bottom: 0.95rem;
-      border-bottom: 2px solid var(--accent);
+      border-bottom: 2px solid var(--blue-grey);
     }
     .socials { font-size: 0.875rem; }
     .socials a { color: var(--accent); }
-    .section-nav, .date, .venue, .earlier-list .role-name { font-size: 0.8125rem; }
-    .section-nav { color: var(--muted); }
+    .date, .venue, .earlier-list .role-name { font-size: 0.8125rem; }
     .blog-ticker {
       display: grid;
       grid-template-columns: auto minmax(0, 1fr) auto;
@@ -51,9 +52,10 @@
       gap: 0.25rem 1rem;
       margin-top: 0.8rem;
       padding: 0.15rem 0.45rem 0.15rem 0.85rem;
-      border: 1px solid #dce5f8;
+      border: 1px solid var(--line);
+      border-inline-start: 3px solid var(--gold);
       border-radius: 0.5rem;
-      background: #f1f5ff;
+      background: var(--tint);
     }
     .ticker-label {
       grid-area: label;
@@ -63,7 +65,7 @@
       color: var(--accent);
       font-size: 0.8125rem;
       font-weight: 690;
-      text-decoration-color: #a9bce8;
+      text-decoration-color: var(--link-underline);
     }
     .ticker-headlines {
       grid-area: headlines;
@@ -85,7 +87,7 @@
       padding-block: 0.1rem;
       font-size: 0.875rem;
       font-weight: 590;
-      text-decoration-color: #a9bce8;
+      text-decoration-color: var(--link-underline);
       overflow-wrap: anywhere;
     }
     .ticker-date { color: var(--muted); font-size: 0.8125rem; }
@@ -102,7 +104,7 @@
       font: 600 0.8125rem/1 var(--sans);
       cursor: pointer;
     }
-    .ticker-controls button:hover { background: #e1eaff; }
+    .ticker-controls button:hover { background: var(--hover-tint); }
     .ticker-controls button:focus-visible { outline: 2px solid var(--accent); outline-offset: -3px; }
     .ticker-announcement {
       position: absolute;
@@ -138,7 +140,7 @@
     .org-mark { width: var(--mark-size); height: var(--mark-size); }
     .org-mark img { width: 80%; height: 80%; border-radius: 0.2rem; }
     .role-location, .citation { color: var(--muted); font-size: 0.8125rem; }
-    .position-group { margin-top: 0.35rem; color: var(--muted); }
+    .role-summary { margin-top: 0.35rem; color: var(--muted); }
     .meta-roles h4 { font-size: 0.9375rem; }
     .meta-roles .date { color: var(--accent); }
     .role-details summary {
@@ -174,9 +176,9 @@
       gap: 0.5rem;
       width: fit-content;
       padding: 0.22rem 0.55rem;
-      border: 1px solid #dce5f8;
+      border: 1px solid var(--line);
       border-radius: 0.35rem;
-      background: #f1f5ff;
+      background: var(--tint);
       color: var(--accent);
       font-weight: 660;
     }
@@ -229,18 +231,27 @@
       .employer-marks { grid-column: 1 / -1; margin-left: 0; }
     }
     @media (max-width: 37rem) {
+      .meta-roles { margin-left: 0.35rem; padding-left: 0.95rem; }
+      .meta-roles > li::before { left: -1.2rem; }
+      .role-details summary { width: 100%; }
       .earlier-list .entry-body { margin-left: 0; }
       .meta .org-heading, .education .org-heading { grid-template-columns: auto minmax(0, 1fr); }
       .meta .org-heading .date, .education .org-heading .date { grid-column: 2; margin-top: -0.35rem; }
       .education ul { margin-inline-start: 0; }
     }
-    @media (max-width: 29rem) {
-      .shell { padding-top: 2rem; }
-      .identity-links { margin-top: 0.65rem; padding-bottom: 0.6rem; }
-      .socials, .section-nav { gap: 0 1rem; }
-    }
-    @media (max-width: 22rem) {
-      .socials, .section-nav { column-gap: 0.45rem; }
+    @media (max-width: 32rem) {
+      body { --gutter: 1rem; }
+      .shell { padding-block: 1.65rem 2.5rem; }
+      .identity-links {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr)) minmax(0, 1.4fr);
+        gap: 0 0.35rem;
+        margin-top: 0.6rem;
+        padding-bottom: 0.5rem;
+      }
+      .socials a { min-width: 0; padding-inline: 0.2rem; overflow-wrap: anywhere; }
+      .content section { padding-block: 1.2rem; }
+      .about-background { display: block; margin-top: 0.65rem; }
     }
   </style>
 </head>
@@ -249,21 +260,14 @@
   <div class="shell wrap">
     <header class="identity">
       <h1>Horatiu Lazu</h1>
-      <div class="identity-links">
-        <nav class="socials" aria-label="Elsewhere online">
-          <a href="https://www.linkedin.com/in/horatiulazu/" target="_blank" rel="noopener">LinkedIn</a>
-          <a href="https://github.com/MathBunny" target="_blank" rel="noopener">GitHub</a>
-          <a href="https://scholar.google.ca/citations?user=jB3VfAsAAAAJ&amp;hl=en" target="_blank" rel="noopener">Google Scholar</a>
-          <a href="blog/index.html" target="_blank" rel="noopener">Blog</a>
-          <a href="https://www.youtube.com/channel/UC1x8xbTXmulYknwNDyrBImQ" target="_blank" rel="noopener">YouTube</a>
-          <a href="https://www.strava.com/athletes/6214103" target="_blank" rel="noopener">Strava</a>
-        </nav>
-        <nav class="section-nav" aria-label="On this page">
-          <a href="#experience">Experience</a>
-          <a href="#publications">Publications</a>
-          <a href="#contact">Contact</a>
-        </nav>
-      </div>
+      <nav class="identity-links socials" aria-label="Elsewhere online">
+        <a href="https://www.linkedin.com/in/horatiulazu/" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="https://github.com/MathBunny" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://scholar.google.ca/citations?user=jB3VfAsAAAAJ&amp;hl=en" target="_blank" rel="noopener">Google Scholar</a>
+        <a href="blog/index.html" target="_blank" rel="noopener">Blog</a>
+        <a href="https://www.youtube.com/channel/UC1x8xbTXmulYknwNDyrBImQ" target="_blank" rel="noopener">YouTube</a>
+        <a href="https://www.strava.com/athletes/6214103" target="_blank" rel="noopener">Strava</a>
+      </nav>
       <aside class="blog-ticker" aria-label="Recent blog posts">
         <a class="ticker-label" href="blog/index.html">From my personal blog</a>
         <div class="ticker-controls" hidden>
@@ -298,7 +302,7 @@
     <main class="content" id="main" tabindex="-1">
       <section id="about" aria-labelledby="about-title">
         <h2 class="section-title" id="about-title">About me</h2>
-        <p>I’m a Staff Software Engineer at Meta specializing in large-scale, data-intensive distributed systems. I lead Meta’s long-term messaging storage strategy for Messenger and Instagram. At the University of Waterloo’s Data Systems Group, I researched autonomous adaptive storage and indexing for dynamic workloads and co-authored papers at the <a href="#publications">VLDB/SIGMOD</a> conferences. Outside work, I like to stay active and read widely on technical topics.</p>
+        <p>I’m a Staff Software Engineer at Meta specializing in large-scale, data-intensive distributed systems. I lead Meta’s long-term messaging storage strategy for Messenger and Instagram. <span class="about-background">At the University of Waterloo’s Data Systems Group, I researched autonomous adaptive storage and indexing for dynamic workloads and co-authored papers at the <a href="#publications">VLDB/SIGMOD</a> conferences. Outside work, I like to stay active and read widely on technical topics.</span></p>
       </section>
       <section id="experience" aria-labelledby="experience-title">
         <h2 class="section-title" id="experience-title">Experience</h2>
@@ -316,7 +320,7 @@
             <li>
               <h4>Staff Software Engineer</h4>
               <span class="date"><time datetime="2024-07">Jul 2024</time>–present</span>
-              <p class="position-group">Messaging Infrastructure - Core Services (E6)</p>
+              <p class="role-summary">Leading the technical strategy and modernization of Meta’s messaging storage infrastructure.</p>
               <details class="role-details">
                 <summary aria-label="Full description for Staff Software Engineer">Full description</summary>
                 <div class="entry-body">
@@ -336,7 +340,7 @@
             <li>
               <h4>Senior Software Engineer</h4>
               <span class="date"><time datetime="2023-01">Jan 2023</time>–<time datetime="2024-06">Jun 2024</time></span>
-              <p class="position-group">Messaging Infrastructure - Core Services (E5)</p>
+              <p class="role-summary">Technical lead for the Messaging Storage team, driving systems architecture and engineering execution.</p>
               <details class="role-details">
                 <summary aria-label="Full description for Senior Software Engineer">Full description</summary>
                 <div class="entry-body">
@@ -347,11 +351,11 @@
             <li>
               <h4>Software Engineer</h4>
               <span class="date"><time datetime="2021-06">Jun 2021</time>–<time datetime="2023-01">Jan 2023</time></span>
-              <p class="position-group">Messaging Infrastructure - Core Services (E3/E4)</p>
+              <p class="role-summary">Distributed systems engineering within Messaging Infrastructure.</p>
               <details class="role-details">
                 <summary aria-label="Full description for Software Engineer">Full description</summary>
                 <div class="entry-body">
-                  <p>Design and implementation of the backend C++/Java systems powering Messaging. Member of the 24/7 on-call rotation, solved several critical site-wide outages. Shipped numerous key initiatives and stabilized the team post-layoffs (which led to E3 -&gt; E5 double-promotion in 2022).</p>
+                  <p>Design and implementation of the backend C++/Java systems powering Messaging. Member of the 24/7 on-call rotation, solved several critical site-wide outages. Shipped numerous key initiatives and stabilized the team post-layoffs.</p>
                 </div>
               </details>
             </li>
