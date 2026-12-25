@@ -36,13 +36,9 @@ a:focus-visible, summary:focus-visible {
 }
 .skip-link:focus { transform: none; }
 .wrap { width: min(100% - 2 * var(--gutter), var(--width, 73rem)); margin-inline: auto; }
-.section-nav, .socials { display: flex; flex-wrap: wrap; gap: 0.35rem 1.35rem; }
-.section-nav a, .socials a { display: inline-flex; align-items: center; min-height: 2.75rem; }
-.section-nav { font-size: 0.875rem; }
-.section-nav a { text-decoration: none; }
-.section-nav a:hover { text-decoration: underline; }
-.socials { font-size: 0.9375rem; font-weight: 570; }
-.socials a { text-decoration-color: var(--line); }
+.socials { display: flex; flex-wrap: wrap; gap: 0.35rem 1.35rem; font-size: 0.9375rem; font-weight: 570; }
+.socials a { display: inline-flex; align-items: center; min-height: 2.75rem; }
+.socials a { text-decoration-color: var(--link-underline); }
 .socials a:hover { text-decoration-color: currentColor; }
 .masthead { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0 1rem; }
 
@@ -106,7 +102,7 @@ section[id], main[id] { scroll-margin-top: 1.5rem; }
   border-radius: 50%;
   background: var(--mark-bg, var(--page));
 }
-.meta-roles > li:first-child::before { background: var(--accent); }
+.meta-roles > li:first-child::before { background: var(--gold); }
 .meta-roles h4 { font-size: 1rem; font-weight: 640; }
 .meta-roles .date { display: block; margin-top: 0.2rem; }
 .earlier-list li { padding-block: 0.9rem; border-bottom: 1px solid var(--line); }
