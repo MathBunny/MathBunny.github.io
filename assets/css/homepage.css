@@ -102,7 +102,7 @@ section[id], main[id] { scroll-margin-top: 1.5rem; }
   border-radius: 50%;
   background: var(--mark-bg, var(--page));
 }
-.meta-roles > li:first-child::before { background: var(--gold); }
+.meta-roles > li:first-child::before { background: var(--accent); }
 .meta-roles h4 { font-size: 1rem; font-weight: 640; }
 .meta-roles .date { display: block; margin-top: 0.2rem; }
 .earlier-list li { padding-block: 0.9rem; border-bottom: 1px solid var(--line); }
