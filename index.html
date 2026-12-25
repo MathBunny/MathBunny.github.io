@@ -1,849 +1,598 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-   <head>
-      <meta charset="UTF-8">
-      <meta name="viewport" content="width=device-width, initial-scale=1.0">
-      <meta name="description" content="Horatiu Lazu's personal portfolio of programming projects, accomplishments, and relevant links such as GitHub and software development site.">
-      <meta name="author" content="Horatiu Lazu">
-      <meta name="keywords" content="Horatiu,Lazu,Horatiu Lazu,Horatiu Stefan Lazu,Programming,Website,SoftwareEngenius,Portfolio">
-      <title>Horatiu Lazu - Personal Website</title>
-      <!-- CSS -->
-      <link href="assets/bootstrap/css/bootstrap.min.css" rel="stylesheet" media="screen">
-      <link href="assets/css/font-awesome.min.css" rel="stylesheet" media="screen">
-      <link href="assets/css/simple-line-icons.css" rel="stylesheet" media="screen">
-      <link href="assets/css/animate.css" rel="stylesheet">
-      <!-- Custom styles CSS -->
-      <link href="assets/css/style.css" rel="stylesheet" media="screen">
-      <script src="assets/js/modernizr.custom.js"></script>
-   </head>
-   <body>
-      <!-- Redirect feature Make more efficient by using an array, and then processing through the array and append the value in link-->
-      <script>
-         if(window.location.toString().indexOf("?synthetic")>=0) {
-         	window.location = "software/projects/synthetic.html";
-         }
-         else if (window.location.toString().indexOf("?newton")>=0) {
-         	window.location = "software/projects/newton.html";
-         }
-	 else if (window.location.toString().indexOf("?pickup")>=0) {
-         	window.location = "subsites/pickup/index.html";
-         }
-         else if (window.location.toString().indexOf("?basilisk")>=0) {
-         	window.location = "software/projects/basilisk.html";
-         }
-         else if (window.location.toString().indexOf("?colorimetric")>=0) {
-         	window.location = "software/projects/colorimetric.html";
-         }
-         else if (window.location.toString().indexOf("?tower")>=0) {
-         	window.location = "software/projects/tower.html";
-         }
-         else if (window.location.toString().indexOf("?atomicsmasher")>=0) {
-         	window.location = "software/projects/atomicsmasher.html";
-         }
-         else if (window.location.toString().indexOf("?miscellaneous")>=0) {
-         	window.location = "software/projects/miscellaneous.html";
-         }
-         else if (window.location.toString().indexOf("?karnaugh")>=0) {
-         	window.location = "software/projects/karnaugh.html";
-         }
-         else if (window.location.toString().indexOf("?slope")>=0) {
-         	window.location = "software/projects/slope.html";
-         }
-         else if (window.location.toString().indexOf("?decanting")>=0) {
-         	window.location = "software/projects/decanting.html";
-         }
-         else if (window.location.toString().indexOf("?convex")>=0) {
-         	window.location = "software/projects/convex.html";
-         }
-         else if (window.location.toString().indexOf("?arduino")>=0) {
-         	window.location = "software/projects/arduino.html";
-         }
-         else if (window.location.toString().indexOf("?template")>=0) {
-         	window.location = "software/tutorials/contest-template.html";
-         }
-      </script>
-      <!-- Home start -->
-      <!--<section id="home" class="pfblock-image screen-height">
-         <div class="home-overlay"></div>
-         <div class="intro">
-         	<div class="start">Hello, my name is:</div>
-         	<h1>Horatiu Lazu</h1>
-         	<div class="start">Welcome to my personal website!</div>
-         </div>
-         <a href="#passions">
-         	<div class="scroll-down">
-         		<span>
-         		<i class="fa fa-angle-down fa-2x"></i>
-         		</span>
-         	</div>
-         </a>
-         </section> -->
-      <!-- Home end -->
-      <!-- Portfolio start -->
-      <section id="portfolio" class="pfblock-gray">
-         <div class="container">
-         <div class="row" style="display: inline-block; margin-bottom: -50px;">
-            <div class="col-sm-12 col-sm-offset-0">
-               <div class="pfblock-header wow fadeInUp">
-                  <br><br><br>
-                  <!-- <img src="./assets/images/MyName.png"/> -->
-
-                  <!-- style="font-family:Source Sans Pro" -->
-                  <h1 class="pfblock-title" id="mainTitle">Welcome to my homepage!</h1>
-                  <br>
-                  <!-- Maybe make it wider? -->
-                  <div class="pfblock-subtitle">
-                     Hello, my name is Horatiu Lazu, currently studying Computer Science at the University of Waterloo. I'm currently a Software Engineering Intern at <a href="https://about.google/" target="_blank">Google</a>. Formerly at <a href="https://about.fb.com/company-info" target="_blank">Facebook</a> in Seattle, <a href="https://www.citadelsecurities.com/" target="_blank">Citadel Securities</a> in Chicago, <a href="https://www.yelp.com/" target="_blank">Yelp</a>  in San Francisco, twice at <a href="https://www.bloomberg.com/professional/" target="_blank">Bloomberg LP</a> in New York</a>.
-                     <br><br>
-                     Road cycling is my hobby, with my <a href="https://github.com/MathBunny/strava-wind-analysis" target="_blank">Strava Wind Analysis</a> site providing analytics and data visualization to over 120,000 users.<br> Feel free to visit my <a href="./blog/index.html" target="_blank">Blog</a>, <a href="http://github.com/MathBunny" target="_blank">GitHub</a>, or my <a href="http://youtube.com/ComputerBunnyMath123" target="_blank">YouTube Channel</a> that has over 1.4 million views.
-                  </div>
-                  <!-- <div class="pfblock-line"></div> -->
-               </div>
-            </div>
-         </div>
-         <hr>
-         <center style="margin-bottom:0px">
-            <div class="pfblock-header wow zoomIn">
-               <img src="./assets/images/LogosCompilation.png" style="margin-right:10px">
-            </div>
-         </center>
-
-         <div class="row" style="display: center; margin-bottom:-20px" id="coops">
-            <div class="col-sm-12 col-sm-offset-0">
-               <div class="pfblock-header wow zoomIn">
-                  <!-- Maybe make it wider? -->
-                  <a href="#coops" id="google-show"> <img src="./assets/images/GoogleLogoCircular.png"> </a>
-                  <a href="#coops" id="fb-show"> <img src="./assets/images/facebooklogonewcircle.png"> </a>
-                  
-                  <!--<a href="#coops" id="uw-ura1-show"> <img src="./assets/images/WaterlooMathLogo.jpg"> </a> -->
-                  <a href="#coops" id="citadel-show"> <img src="./assets/images/CitadelLogo2Circle.png"> </a>
-                  <a href="#coops" id="yelp-show"> <img src="./assets/images/YelpLogoCircle.png"> </a>
-                  <a href="#coops" id="bloomberg2-show"> <img src="./assets/images/BloombergLogoCircle.png"> </a>
-                  <a href="#coops" id="bloomberg1-show"> <img src="./assets/images/BloombergLogoCircle.png"> </a>
-                  <a href="#coops" id="bluesun-show"> <img src="./assets/images/WealthServLogo.png"> </a>
-               </div>
-            </div>
-
-            <!-- 
-            <div class="col-sm-12 col-sm-offset-0">
-               <div class="pfblock-header wow zoomIn">
-                  <a href="#coops" id="google-show"> <img src="./assets/images/circular-logos/CircularGoogleLogo.png"> </a
-                  <a href="#coops" id="fb-show"> <img src="./assets/images/circular-logos/CircularFacebookLogo.png"> </a>
-                  
-                  <a href="#coops" id="citadel-show"> <img src="./assets/images/circular-logos/CircularCitadeLogo.png"> </a>
-                  <a href="#coops" id="yelp-show"> <img src="./assets/images/circular-logos/CircularYelpLogo.png"> </a>
-                  <a href="#coops" id="bloomberg2-show"> <img src="./assets/images/circular-logos/CircularBloombergLogo.png"> </a>
-                  <a href="#coops" id="bloomberg1-show"> <img src="./assets/images/circular-logos/CircularBloombergLogo.png"> </a>
-                  <a href="#coops" id="bluesun-show"> <img src="./assets/images/circular-logos/WealthServLogo2.png"> </a>
-               </div>
-            </div>
-         -->
-
-         </div>
-         <div class="row" id="fb-coop">
-            <div class="col-lg-12">
-               <div class="iconbox wow fadeIn">
-                  <div class="iconbox-text">
-                     <div class="iconbox-desc">
-                        <div class="accordion" id="FBAccordian">
-                           <div class="accordion-group">
-                              <div class="accordion-heading">
-                                 <a class="accordion-toggle" data-toggle="collapse" data-parent="#FBAccordian" href="#FBCollapse">
-                                 </a>
-                              </div>
-                              <div id="FBCollapse" class="accordion-body collapse">
-                                 <!-- <a href=""><img src="./assets/images/FacebookLogoLarge.png"></a> -->
-                                 <img src="./assets/images/FacebookLogoNew.png"></a>
-                                 <!-- <img src="https://i.imgur.com/HgiSc0S.png"/> -->
-                                 <br>
-                                 <div class="pfblock-subtitle" style="font-size:15px">
-                                    <br>In Winter 2020, I joined Facebook in Seattle, Washington on the Messenger Real-Time Signaling team. The Messenger RT Signaling team is responsible for all real-time communication signaling used by Facebook's family of products excluding WhatsApp (which includes Messenger and Instagram).
-                                    <br><br>
-                                    My primary project was redesigning the synchronization and outbound APIs for the multiway calling service. Using a pipelined architecture, the different paths used to establish and maintain hundreds of millions of calls daily now allows product teams to have cleaner/more efficient control flow and instrumentation.
-
-                                    <br><br>
-
-                                    <center><a href="#mainTitle"> 
-                                       <div class="scroll-up"></div>
-                                       <button onclick="hideAll();" href="#mainTitle">Hide</button>
-                                       </a>
-                                    </center>
-                                 </div>
-                                 <button id="FBShow" style="display:none;"class="FBSeeMore" data-toggle="collapse" href="#FBCollapse">See More</button>
-                              </div>
-                           </div>
-                        </div>
-                     </div>
-                  </div>
-               </div>
-            </div>
-         </div>
-
-         <div class="row" id="google-coop">
-            <div class="col-lg-12">
-               <div class="iconbox wow fadeIn">
-                  <div class="iconbox-text">
-                     <div class="iconbox-desc">
-                        <div class="accordion" id="GoogleAccordian">
-                           <div class="accordion-group">
-                              <div class="accordion-heading">
-                                 <a class="accordion-toggle" data-toggle="collapse" data-parent="#GoogleAccordian" href="#GoogleCollapse">
-                                 </a>
-                              </div>
-                              <div id="GoogleCollapse" class="accordion-body collapse">
-                                 <a href=""><img src="./assets/images/GoogleLogoLarge2.png"></a>
-                                 <a href="https://firebase.google.com/" target="_blank"><img src="./assets/images/firebaselogolarge.png"></a>
-                                 <br>
-                                 <div class="pfblock-subtitle" style="font-size:15px">
-                                    In Summer 2020 I joined Google for a remote internship (originally based out of Mountain View, California) on their Firebase SDKs team. <a href="https://firebase.google.com/" target="_blank">Firebase</a> is Google's mobile platform that helps you develop high-quality apps, known mostly for their real-time database but now consists of 18 other products as well.
-
-                                    <br><br>During my first month I <a href="https://github.com/firebase/firebase-admin-dotnet/commit/d5a7a3f1b34019f5656331b81e5a6f832f7f7a48" target="_blank">built</a> and <a href="https://twitter.com/FirebaseRelease/status/1273362463627579394" target="_blank">shipped</a> the ability to bulk import users into Firebase in C#. For the remainder of the internship, I am focusing on large-scale refactoring to modularize and auto-generate typings from the source for the Node.js Admin SDK.  
-                                    <br><br>
-                                    <center><a href="#mainTitle"> 
-                                       <div class="scroll-up">
-                                 </div>
-                                       <button onclick="hideAll();" href="#mainTitle">Hide</button>
-                                       </a>
-                                    </center>
-                                 </div>
-                                 <button id="GoogleShow" style="display:none;"class="GoogleSeeMore" data-toggle="collapse" href="#GoogleCollapse">See More</button>
-                              </div>
-                           </div>
-                        </div>
-                     </div>
-                  </div>
-               </div>
-            </div>
-         </div>
-
-
-         <!--<div class="row" id="uw-ura1">
-            <div class="col-lg-12">
-               <div class="iconbox wow fadeIn">
-                  <div class="iconbox-text">
-                     <div class="iconbox-desc">
-                        <div class="accordion" id="URAAccordian1">
-                           <div class="accordion-group">
-                              <div class="accordion-heading">
-                                 <a class="accordion-toggle" data-toggle="collapse" data-parent="#URAAccordian1" href="#URACollapse1">
-                                 </a>
-                              </div>
-                              <div id="UWURACollapse1" class="accordion-body collapse">
-                                 <a href=""><img src="./assets/images/WaterlooMathLarge.gif"></a>
-                                 <br>
-                                 <div class="pfblock-subtitle" style="font-size:15px">
-                                    In Summer 2019 I joined Citadel Securities in Chicago, Illinois to work on the trading platform in C++. By combining low-latency software and quantitative research, Citadel Securities <a href="https://www.citadelsecurities.com/products/equities-and-options/" target="_blank">trades over a billion stocks daily</a> constituting ~40% of US retail equities trade volume and is the largest market maker in the US. 
-                                    <br><br>
-                                    <u> <a href="https://www.youtube.com/watch?v=2u007Msq1qo" target="_blank"> Learn more about HFT (High-Frequency Trading) and Citadel. </a> </u><br><br>
-
-                                    <center><a href="#mainTitle"> 
-                                       <div class="scroll-up"></div>
-                                       <button onclick="hideAll();" href="#mainTitle">Hide</button>
-                                       </a>
-                                    </center>
-                                 </div>
-                                 <button id="URAShow1" style="display:none;"class="URASeeMore1" data-toggle="collapse" href="#URACollapse1">See More</button>
-                              </div>
-                           </div>
-                        </div>
-                     </div>
-                  </div>
-               </div>
-            </div>
-         </div> -->
-         <div class="row" id="citadel-coop">
-            <div class="col-lg-12">
-               <div class="iconbox wow fadeIn">
-                  <div class="iconbox-text">
-                     <div class="iconbox-desc">
-                        <div class="accordion" id="CitadelAccordian">
-                           <div class="accordion-group">
-                              <div class="accordion-heading">
-                                 <a class="accordion-toggle" data-toggle="collapse" data-parent="#CitadelAccordian" href="#CitadelCollapse">
-                                 </a>
-                              </div>
-                              <div id="CitadelCollapse" class="accordion-body collapse">
-                                 <a href=""><img src="./assets/images/CitadelLogoLarge.png"></a>
-                                 <br>
-                                 <div class="pfblock-subtitle" style="font-size:15px">
-                                    In Summer 2019 I joined Citadel Securities in Chicago, Illinois to work on the trading platform in C++. By combining low-latency software and quantitative research, Citadel Securities <a href="https://www.citadelsecurities.com/products/equities-and-options/" target="_blank">trades over a billion stocks daily</a> constituting ~40% of US retail equities trade volume and is the largest market maker in the US. 
-                                    <br><br>
-                                    <u> <a href="https://www.youtube.com/watch?v=2u007Msq1qo" target="_blank"> Learn more about HFT (High-Frequency Trading) and Citadel. </a> </u><br><br>
-
-                                    <center><a href="#mainTitle"> 
-                                    	<div class="scroll-up">
-							         	</div>
-                                    	<button onclick="hideAll();" href="#mainTitle">Hide</button>
-                                    	</a>
-                                    </center>
-                                 </div>
-                                 <button id="CitadelShow" style="display:none;"class="CitadelSeeMore" data-toggle="collapse" href="#CitadelCollapse">See More</button>
-                              </div>
-                           </div>
-                        </div>
-                     </div>
-                  </div>
-               </div>
-            </div>
-         </div>
-         <div class="row" id="yelp-coop">
-            <div class="col-lg-12">
-               <div class="iconbox wow fadeIn">
-                  <div class="iconbox-text">
-                     <div class="iconbox-desc">
-                        <div class="accordion" id="YelpAccordian">
-                           <div class="accordion-group">
-                              <div class="accordion-heading">
-                                 <a class="accordion-toggle" data-toggle="collapse" data-parent="#YelpAccordian" href="#YelpCollapse">
-                                 </a>
-                              </div>
-                              <div id="YelpCollapse" class="accordion-body collapse">
-                                 <img src="./assets/images/YelpLogoLarge.png">
-                                 <br>
-                                 <div class="pfblock-subtitle" style="font-size:15px">
-                                    In Fall 2018, I joined Yelp on their Production Engineering Team in San Francisco, California. The Production Engineering Team is responsible for handling the scale of over 100 million monthly active users on Yelp, which includes lower level systems and infrastructure.
-                                    <br> <br>I developed and shipped a scalable cloud metadata search service using Elasticsearch, Python, Terraform and AWS. This service allows for expressive discovery using a custom defined DSL, features a RESTful interface powered by a serverless architecture and provides an elegant dashboard written in React.
-                                    <br><br>
-                                    <center><a href="#mainTitle"> 
-                                    	<div class="scroll-up">
-							         	</div>
-                                    	<button onclick="hideAll();" href="#mainTitle">Hide</button>
-                                    	</a>
-                                    </center>
-                                 </div>
-                                 <button id="YelpShow" style="display:none;"class="YelpSeeMore" data-toggle="collapse" href="#YelpCollapse">See More</button>
-                              </div>
-                           </div>
-                        </div>
-                     </div>
-                  </div>
-               </div>
-            </div>
-         </div>
-         <div class="row" id="bloomberg2-coop">
-            <div class="col-lg-12">
-               <div class="iconbox wow fadeIn">
-                  <div class="iconbox-text">
-                     <div class="iconbox-desc">
-                        <div class="accordion" id="Bloomberg2Accordian">
-                           <div class="accordion-group">
-                              <div class="accordion-heading">
-                                 <a class="accordion-toggle" data-toggle="collapse" data-parent="#Bloomberg2Accordian" href="#Bloomberg2Collapse">
-                                 </a>
-                              </div>
-                              <div id="Bloomberg2Collapse" class="accordion-body collapse">
-                                 <img src="./assets/images/BloombergLogoLarge.png">
-                                 <br>
-                                 <div class="pfblock-subtitle" style="font-size:15px">
-                                    In Winter 2018, I returned to Bloomberg LP for another term in New York! I joined the Fixed Income Core Search Team, which is responsible for powering all fixed income search related infrastructure and functionality across Bloomberg products.
-                                    <br><br>
-                                    I worked on contributing the ability to perform high-performance distributed joins across sharded collections and SolrCloud clusters via ZooKeeper host to Apache Solr. Using various optimizations including leveraging uninverting Lucene data-structures, extensive performance profiling,use of efficient data-structures (roaring bitmaps) and compression techniques: the average join query time was reduced by over 88.7% compared to streaming intersect expressions. 
-                                    <br><br>
-
-                                    <u> <a href="./blog/school/2018/05/01/secondcoop.html" target="_blank"> Read more about this experience in my blog post. </a> </u>
-                                    
-                                    <center><a href="#mainTitle"> 
-                                    	<div class="scroll-up">
-							         	</div>
-                                    <br>
-                                    	<button onclick="hideAll();" href="#mainTitle">Hide</button>
-                                    	</a>
-                                    </center>
-                                 </div>
-                                 <button id="Bloomberg2Show" style="display:none;"class="Bloomberg2SeeMore" data-toggle="collapse" href="#Bloomberg2Collapse">See More</button>
-                              </div>
-                           </div>
-                        </div>
-                     </div>
-                  </div>
-               </div>
-            </div>
-         </div>
-         <div class="row" id="bloomberg1-coop">
-            <div class="col-lg-12">
-               <div class="iconbox wow fadeIn">
-                  <div class="iconbox-text">
-                     <div class="iconbox-desc">
-                        <div class="accordion" id="BloombergAccordian">
-                           <div class="accordion-group">
-                              <div class="accordion-heading">
-                                 <a class="accordion-toggle" data-toggle="collapse" data-parent="#BloombergAccordian" href="#Bloomberg1Collapse">
-                                 </a>
-                              </div>
-                              <div id="Bloomberg1Collapse" class="accordion-body collapse">
-                                 <img src="./assets/images/BloombergLogoLarge.png">
-                                 <br>
-                                 <div class="pfblock-subtitle" style="font-size:15px">
-                                    In Summer 2017, for my first co-op term, I went to Bloomberg LP in New York. I joined the Excel Add-In team, responsible for bringing real-time and historical financial data from the Terminal straight into their Excel spreadsheets and perform financial analysis.
-                                    <br><br>
-                                    My first project was developing a machine learning collaborative filtering recommender system to generate personalized recommendations for the 250,000+ monthly Excel Add-In users in terms of which Excel Add-In functions they should explore. For my second project I worked on prototyping a chatbot to compose Bloomberg Query Language queries for equity and bond questions posed by users and fetching the respective results.
-                                    <br><br>
-                                    <u> <a href="./blog/school/2017/08/26/firstcoop.html" target="_blank"> Read more about this experience in my blog post. </a> </u>
-                                    <br><br>
-                                    <center><a href="#mainTitle"> 
-                                    	<div class="scroll-up">
-							         	</div>
-                                    	<button onclick="hideAll();" href="#mainTitle">Hide</button>
-                                    	</a>
-                                    </center>
-                                 </div>
-                                 <button id="Bloomberg1Show" style="display:none;"class="BloombergSeeMore" data-toggle="collapse" href="#Bloomberg1Collapse">See More</button>
-                              </div>
-                           </div>
-                        </div>
-                     </div>
-                  </div>
-               </div>
-            </div>
-         </div>
-         <div class="row" id="bluesun-coop">
-            <div class="col-lg-12">
-               <div class="iconbox wow fadeIn">
-                  <div class="iconbox-text">
-                     <div class="iconbox-desc">
-                        <div class="accordion" id="BluesunAccordian">
-                           <div class="accordion-group">
-                              <div class="accordion-heading">
-                                 <a class="accordion-toggle" data-toggle="collapse" data-parent="#BluesunAccordian" href="#BluesunCollapse">
-                                 </a>
-                              </div>
-                              <div id="BluesunCollapse" class="accordion-body collapse">
-                                 <img src="./assets/images/BluesunLogoLarge.png">
-                                 <div class="pfblock-subtitle" style="font-size:15px">
-                                    <br>
-                                    In Summer 2016, I joined Bluesun in Appleby Ontario for an internship. Bluesun is the largest provider of insurance software (WealthServ) in Canada for the private channel. I am very grateful for the opportunity I had at Bluesun, since I had only graduated high-school but they were still willing to take me on board. 
-                                    <br><br>My project for that summer was creating a multi-threaded wrapper of the git-tf migration tool in C# to convert all their TFS (Team Foundation Server) repositories to Git. The wrapper allowed for queuing, fixing working tree file corruptions, and executing branches as seperate threads improving performance by up to 70%.
-                                    <br><br>
-                                    <center><a href="#mainTitle"> 
-                                    	<div class="scroll-up">
-							         	</div>
-                                    	<button onclick="hideAll();" href="#mainTitle">Hide</button>
-                                    	</a>
-                                    </center>
-                                 </div>
-                              </div>
-                           </div>
-                           <button id="BluesunShow" style="display:none;"class="BluesunSeeMore" data-toggle="collapse" href="#BluesunCollapse">See More</button>
-                        </div>
-                     </div>
-                  </div>
-               </div>
-            </div>
-         </div>
-         <hr>
-         <div class="row">
-            <div class="col-lg-6">
-               <div class="iconbox wow slideInLeft">
-                  <div class="iconbox-icon">
-                     <i class="fa fa-code" aria-hidden="true"></i>
-                     <i class="fa fa-trophy" aria-hidden="true"></i>
-                     <i class="fa fa-book" aria-hidden="true"></i>
-                     <i class="fa fa-terminal" aria-hidden="true"></i>
-                     <!--<span class="fa fa-car" aria-hidden="true"></span> -->
-                  </div>
-                  <div class="iconbox-text">
-                     <h3 class="iconbox-title">Computing Competitions & Awards</h3>
-                     <div class="iconbox-desc">
-                        <div class="accordion" id="accordion3">
-                           <div class="accordion-group">
-                              <div class="accordion-heading">
-                                 <a class="accordion-toggle" data-toggle="collapse" data-parent="#accordion3" href="#collapseThree">
-                                 </a>
-                              </div>
-                              <div id="collapseThree" class="accordion-body collapse">
-                                 HackerRank Algorithm Contests - 98th Percentile Rating, O(1) Division <br>
-                                 USA Computing Olympiad 2016 - Platinum Division (Top Division) <br>
-                                 Canadian Computing Competition Senior 2015 - Group 2 (Top-50 of 1500) <br>
-                                 Canadian Computing Competition Junior 2014 - Group 1 (Perfect Score) <br>
-                                 Strava Worldwide API Developer Challenge 2016 - Winner <br>
-                                 <br>
-                                 University of Waterloo - $10,000 Mathematics Scholarship (1 of 10) <br>
-                                 William Lyon Mackenzie - Computer Programming Excellence Award <br>
-                                 Toronto Secondary School Chess Championships - Bronze Medal <br>
-                                 Euclid Mathematics Contest - Distinction (Top 10%) <br>
-                                 <br>
-                              </div>
-                              <button class="SeeMore3" data-toggle="collapse" href="#collapseThree">See More</button>
-                           </div>
-                        </div>
-                     </div>
-                  </div>
-               </div>
-            </div>
-            <div class="col-lg-6">
-               <div class="iconbox wow slideInRight">
-                  <div class="iconbox-icon">
-                     <i class="fa fa-building" aria-hidden="true"></i>
-                     <i class="fa fa-briefcase" aria-hidden="true"></i>
-                     <i class="fa fa-graduation-cap" aria-hidden="true"></i>
-                     <i class="fa fa-university" aria-hidden="true"></i>
-                  </div>
-                  <div class="iconbox-text">
-                     <h3 class="iconbox-title">Experience & Education</h3>
-                     <div class="iconbox-desc">
-                        <div class="accordion" id="accordion4">
-                           <div class="accordion-group">
-                              <div class="accordion-heading">
-                                 <a class="accordion-toggle" data-toggle="collapse" data-parent="#accordion4" href="#collapseThree">
-                                 </a>
-                              </div>
-                              <div id="collapseFour" class="accordion-body collapse">
-                                 Google / Display Ads Infrastructure - Software Engineering Intern - 2020<br>
-                                 Facebook / Messenger RT Signals - Software Engineering Intern - 2020<br>
-                                 Citadel Securities / MM Trading Platform - Software Engineering Intern - 2019<br>
-                                 Yelp / Production Engineering - Software Engineering Intern - 2018 <br>
-                                 Bloomberg LP / Fixed Income Search - Software Engineering Intern - 2018 <br>
-                                 Bloomberg LP / Excel Add-In (DAPI) - Software Engineering Intern - 2017 <br>
-                                 Bluesun (WealthServ) - Software Developer Intern - 2016 <br>
-                                 <br>
-                                 University of Waterloo - Computer Science (3.97 mGPA) - 2016/2021 <br>
-                                 Teaching Assistant - Linear Algebra (Math 136) - Fall 2017 <br>
-                                 <br>
-                              </div>
-                              <button class="SeeMore4" data-toggle="collapse" href="#collapseFour">See More</button>
-                           </div>
-                        </div>
-                     </div>
-                  </div>
-               </div>
-            </div>
-         </div>
-         <div class="row">
-            <div class="col-xs-12 col-sm-6 col-md-6">
-               <a href="https://github.com/MathBunny/strava-wind-analysis" target="_blank" style="text-decoration:none;color:white;" target="_blank" style="text-decoration:none;">
-                  <div class="grid wow zoomIn">
-                     <figure class="effect-bubba">
-                        <img src="assets/images/stravawindanalysis.png" alt="Horatiu Lazu"/><!-- b -->
-                        <figcaption>
-                           <h2>
-               <a href = "https://github.com/MathBunny/strava-wind-analysis" target="_blank" style="text-decoration:none;color:white;"> Strava Wind <span>Analysis</span> </a></h2>
-               <p>Provides historical and aggregate ride/segment analytics, data visualization and machine learning for cyclists on the Strava platform</p>
-               </figcaption>
-               </figure>
-               </div>
-               </a> 
-            </div>
-            <div class="col-xs-12 col-sm-6 col-md-6">
-               <a href="software/projects/karnaugh/site/index.html" target="_blank" style="text-decoration:none;">
-                  <div class="grid wow zoomIn">
-                     <figure class="effect-bubba">
-                        <img src="assets/images/KarnaughMap4VariableWide.png" alt="Horatiu Lazu"/>
-                        <figcaption>
-                           <h2>
-               <a href = "software/projects/karnaugh/site/index.html" target="_blank" style="text-decoration:none;color:white;">Karnaugh <span>Simplification</span></a></h2>
-               <p>Simplifies boolean expressions visually.</p>
-               </figcaption>
-               </figure>
-               </div>
-            </div>
-         </div>
-         <div class="row">
-            <div class="col-xs-12 col-sm-4 col-md-4">
-               <a href="software/projects/slope.html" target="_blank" style="text-decoration:none;">
-                  <div class="grid wow zoomIn">
-                     <figure class="effect-bubba">
-                        <!-- assets/images/item-8b.png BasiliskMainMenuMobile.png --> 
-                        <img src="assets/images/slope-field-screenshot-main.png" alt="Horatiu Lazu"/> 
-                        <!-- <img src="software/images/BasiliskMainScreenshot.png"/> -->
-                        <figcaption>
-                           <h2>
-               <a href="software/projects/slope.html" target="_blank" style="text-decoration:none;color:white;">Slope Field <span>Generator</span></a></h2>
-               <p>Graphs slope fields from seperable differentials.</p>
-               </figcaption>
-               </figure>
-               </div>
-            </div>
-            <div class="col-xs-12 col-sm-4 col-md-4">
-               <a href="software/projects/decanting.html" target="_blank" style="text-decoration:none;">
-                  <div class="grid wow zoomIn">
-                     <figure class="effect-bubba">
-                        <img src="assets/images/decanting-screenshot-main.png" alt="Horatiu Lazu"/> 
-                        <figcaption>
-                           <h2>
-               <a href="software/projects/decanting.html" target="_blank" style="text-decoration:none;color:white;">Decanting<span>Puzzle</span></a></h2>
-               <p><a href = "software/projects/decanting.html" target="_blank" style="text-decoration:none;color:white;">Android puzzle game with level generator & solver.</a></p>
-               </figcaption>			
-               </figure>
-               </div>
-            </div>
-            <div class="col-xs-12 col-sm-4 col-md-4">
-               <a href="software/projects/convex.html" target="_blank" style="text-decoration:none;">
-                  <div class="grid wow zoomIn">
-                     <figure class="effect-bubba">
-                        <img src="assets/images/Convex-hull-screenshot-sample.png" alt="Horatiu Lazu"/>
-                        <figcaption>
-                           <h2>
-               <a href="software/projects/convex.html" target="_blank" style="text-decoration:none;color:white;">Convex Hull <span>Visualizer</span></a></h2>
-               <p><a href = "software/projects/convex.html" target="_blank" style="text-decoration:none;color:white;">Generates convex hulls with Graham Scan algorithm.</a></p>
-               </figcaption>			
-               </figure>
-               </div>
-            </div>
-         </div>
-         <!-- .row -->
-         <div class="row">
-            <div class="col-xs-12 col-sm-4 col-md-4">
-               <a href="https://github.com/MathBunny/mandelbrot-fractal-generator" target="_blank" style="text-decoration:none;">
-                  <div class="grid wow zoomIn">
-                     <figure class="effect-bubba">
-                        <img src="assets/images/AndroidFractals.png" alt="Horatiu Lazu"/><!-- b -->
-                        <figcaption>
-                           <h2>
-               <a href = "https://github.com/MathBunny/mandelbrot-fractal-generator" target="_blank" style="text-decoration:none;color:white;"> Mandlebrot Set <span>Generator</span> </a></h2>
-               <p>Generates fractals.</p>
-               </figcaption>
-               </figure>
-               </div>
-               </a> 
-            </div>
-            <div class="col-xs-12 col-sm-4 col-md-4">
-               <a href="software/projects/synthetic.html" target="_blank" style="text-decoration:none;">
-                  <div class="grid wow zoomIn">
-                     <figure class="effect-bubba">
-                        <img src="assets/images/item-2b.png" alt="Horatiu Lazu"/>
-                        <figcaption>
-                           <h2>
-               <a href = "software/projects/synthetic.html" target="_blank" style="text-decoration:none;color:white;">Synthetic <span>Division</span></a></h2>
-               <p>Demonstrates Ruffini's extended law of division.</p>
-               </figcaption>
-               </figure>
-               </div>
-            </div>
-            <div class="col-xs-12 col-sm-4 col-md-4">
-               <a href="software/projects/atomicsmasher.html" target="_blank" style="text-decoration:none;">
-                  <div class="grid wow zoomIn">
-                     <figure class="effect-bubba">
-                        <img src="assets/images/item-3b.png" alt="Horatiu Lazu"/>
-                        <figcaption>
-                           <h2>
-               <a href = "software/projects/atomicsmasher.html" target="_blank" style="text-decoration:none;color:white;"> Atomic <span>Smasher</span></a></h2>
-               <p>Demonstrates the basics of chemistry in a game.</p>
-               </figcaption>
-               </figure>
-               </div>
-               </a>
-            </div>
-            <div class="col-xs-12 col-sm-4 col-md-4">
-               <a href="software/projects/segment.html" target="_blank" style="text-decoration:none;">
-                  <div class="grid wow zoomIn">
-                     <figure class="effect-bubba">
-                        <!-- assets/images/item-8b.png BasiliskMainMenuMobile.png --> 
-                        <img src="assets/images/strava-segment.png" alt="Horatiu Lazu"/> 
-                        <!-- <img src="software/images/BasiliskMainScreenshot.png"/> -->
-                        <figcaption>
-                           <h2>
-               <a href="software/projects/segment.html" target="_blank" style="text-decoration:none;color:white;">Segment <span>Analysis</span></a></h2>
-               <p>Calculates wind influence on cycling rides.</p>
-               </figcaption>
-               </figure>
-               </div>
-            </div>
-            <div class="col-xs-12 col-sm-4 col-md-4">
-               <a href="software/projects/newton.html" target="_blank" style="text-decoration:none;">
-                  <div class="grid wow zoomIn">
-                     <figure class="effect-bubba">
-                        <img src="assets/images/newton-raphson2.png" alt="Horatiu Lazu"/> 
-                        <figcaption>
-                           <h2>
-               <a href="software/projects/newton.html" target="_blank" style="text-decoration:none;color:white;"> Newton's <span>Approximation</span></a></h2>
-               <p><a href = "software/projects/newton.html" target="_blank" style="text-decoration:none;color:white;">Finds roots of any expression.</a></p>
-               </figcaption>			
-               </figure>
-               </div>
-            </div>
-            <div class="col-xs-12 col-sm-4 col-md-4">
-               <a href="software/projects/basilisk.html" target="_blank" style="text-decoration:none;">
-                  <div class="grid wow zoomIn">
-                     <figure class="effect-bubba">
-                        <!-- assets/images/item-8b.png BasiliskMainMenuMobile.png --> 
-                        <img src="assets/images/item-8b.png" alt="Horatiu Lazu"/> 
-                        <!-- <img src="software/images/BasiliskMainScreenshot.png"/> -->
-                        <figcaption>
-                           <h2>
-               <a href="software/projects/basilisk.html" target="_blank" style="text-decoration:none;color:white;">Basilisk <span>3D</span></a></h2>
-               <p>Snake game with various game-modes.</p>
-               </figcaption>
-               </figure>
-               </div>
-            </div>
-         </div>
-         <br><br>
-         <!-- .contaier -->
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Horatiu Lazu’s experience, publications, education, and contact information.">
+  <title>Horatiu Lazu's Homepage</title>
+  <link rel="stylesheet" href="assets/css/homepage.css">
+  <script src="assets/js/blog-ticker.js" defer></script>
+  <style>
+    body {
+      --page: #fdfdfe;
+      --ink: #1b2230;
+      --muted: #515c70;
+      --line: #dce2ed;
+      --accent: #2a50a9;
+      --width: 59rem;
+      --mark-radius: 0.35rem;
+      --mark-size: 3rem;
+      --date-width: 9.55rem;
+      font-size: 0.9375rem;
+    }
+    .shell { padding-block: clamp(2.5rem, 6vw, 5.65rem) 4rem; }
+    h1 {
+      color: var(--accent);
+      font-family: Baskerville, var(--serif);
+      font-size: clamp(2.15rem, 6.4vw, 5rem);
+      font-style: italic;
+      font-weight: 400;
+      line-height: 1.03;
+      letter-spacing: -0.035em;
+    }
+    .identity-links {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 0 1.25rem;
+      margin-top: 1.15rem;
+      padding-bottom: 0.95rem;
+      border-bottom: 2px solid var(--accent);
+    }
+    .socials { font-size: 0.875rem; }
+    .socials a { color: var(--accent); }
+    .section-nav, .date, .venue, .earlier-list .role-name { font-size: 0.8125rem; }
+    .section-nav { color: var(--muted); }
+    .blog-ticker {
+      display: grid;
+      grid-template-columns: auto minmax(0, 1fr) auto;
+      grid-template-areas: "label headlines controls";
+      align-items: center;
+      gap: 0.25rem 1rem;
+      margin-top: 0.8rem;
+      padding: 0.15rem 0.45rem 0.15rem 0.85rem;
+      border: 1px solid #dce5f8;
+      border-radius: 0.5rem;
+      background: #f1f5ff;
+    }
+    .ticker-label {
+      grid-area: label;
+      display: flex;
+      align-items: center;
+      min-height: 2.75rem;
+      color: var(--accent);
+      font-size: 0.8125rem;
+      font-weight: 690;
+      text-decoration-color: #a9bce8;
+    }
+    .ticker-headlines {
+      grid-area: headlines;
+      display: grid;
+      align-items: center;
+      margin: 0;
+      padding: 0;
+      list-style: none;
+    }
+    .ticker-headlines li {
+      grid-area: 1 / 1;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: baseline;
+      gap: 0.1rem 0.65rem;
+    }
+    .ticker-headlines li:not(.is-current) { visibility: hidden; }
+    .ticker-headlines a {
+      padding-block: 0.1rem;
+      font-size: 0.875rem;
+      font-weight: 590;
+      text-decoration-color: #a9bce8;
+      overflow-wrap: anywhere;
+    }
+    .ticker-date { color: var(--muted); font-size: 0.8125rem; }
+    .ticker-controls { grid-area: controls; display: flex; }
+    .ticker-controls[hidden] { display: none; }
+    .ticker-controls button {
+      min-width: 3.45rem;
+      min-height: 2.75rem;
+      padding: 0 0.4rem;
+      border: 0;
+      border-radius: 0.35rem;
+      background: transparent;
+      color: var(--accent);
+      font: 600 0.8125rem/1 var(--sans);
+      cursor: pointer;
+    }
+    .ticker-controls button:hover { background: #e1eaff; }
+    .ticker-controls button:focus-visible { outline: 2px solid var(--accent); outline-offset: -3px; }
+    .ticker-announcement {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      overflow: hidden;
+      clip-path: inset(50%);
+      white-space: nowrap;
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .ticker-headlines .ticker-enter { animation: ticker-enter 240ms ease-out both; }
+      @keyframes ticker-enter {
+        from { opacity: 0.72; transform: translateY(0.35rem); }
+        to { opacity: 1; transform: translateY(0); }
+      }
+    }
+    .content { font-weight: 350; line-height: 1.62; }
+    .content :is(.date, .role-name, .role-location, .citation) { font-weight: 400; }
+    .content section {
+      display: grid;
+      grid-template-columns: 8.5rem minmax(0, 1fr);
+      align-items: start;
+      gap: 0 2rem;
+      padding-block: 1.65rem;
+      border-bottom: 1px solid var(--line);
+    }
+    .content section > :not(h2) { grid-column: 2; }
+    #contact { border-bottom: 0; }
+    .section-title { margin: 0; font-size: 1.125rem; font-weight: 655; letter-spacing: -0.025em; }
+    .org-heading h3 { font-size: 1rem; }
+    .meta .org-heading { margin-bottom: 1.25rem; }
+    .meta .org-heading h3, .paper h3 { font-size: 1.0625rem; }
+    .org-mark { width: var(--mark-size); height: var(--mark-size); }
+    .org-mark img { width: 80%; height: 80%; border-radius: 0.2rem; }
+    .role-location, .citation { color: var(--muted); font-size: 0.8125rem; }
+    .position-group { margin-top: 0.35rem; color: var(--muted); }
+    .meta-roles h4 { font-size: 0.9375rem; }
+    .meta-roles .date { color: var(--accent); }
+    .role-details summary {
+      width: fit-content;
+      min-height: 2.75rem;
+      padding-block: 0.55rem;
+      color: var(--accent);
+      font-size: 0.8125rem;
+      font-weight: 580;
+      cursor: pointer;
+    }
+    .role-details summary:hover { text-decoration: underline; text-underline-offset: 0.22em; }
+    .entry-body { color: var(--muted); }
+    .entry-body p + p { margin-top: 0.75rem; }
+    .entry-team { color: var(--ink); font-weight: 560; }
+    .entry-body ul, .education ul { margin-block: 0.4rem 0; padding-left: 1.15rem; }
+    .entry-body li + li, .education li + li { margin-top: 0.25rem; }
+    .previous { margin-top: 1.15rem; border-top: 1px solid var(--line); }
+    .previous summary { gap: 0.65rem; padding-block: 0.8rem 0; }
+    .previous[open] summary { padding-bottom: 0.65rem; border-bottom: 1px solid var(--line); }
+    .previous summary .date { margin-left: 0.3rem; font-size: 0.75rem; }
+    .previous summary::after { margin-left: 0.15rem; font-size: 1.1875rem; }
+    .employer-marks { display: flex; flex-wrap: wrap; align-items: center; gap: 0.4rem; margin-left: auto; }
+    .employer-marks img { display: block; width: 1.95rem; height: 1.95rem; border-radius: 0.2rem; object-fit: contain; }
+    .employer-marks .bluesun-mark, .org-mark .bluesun-mark { object-fit: cover; object-position: left center; }
+    .earlier-list .entry-body { margin: 0.55rem 0 0 calc(var(--mark-size) + 0.8rem); }
+    .earlier-list li:last-child { border-bottom: 0; }
+    .earlier-list .entry-body li { padding: 0; border: 0; }
+    .paper + .paper { margin-top: 1.05rem; padding-top: 1.05rem; border-top: 1px solid var(--line); }
+    .venue {
+      display: inline-flex;
+      align-items: baseline;
+      gap: 0.5rem;
+      width: fit-content;
+      padding: 0.22rem 0.55rem;
+      border: 1px solid #dce5f8;
+      border-radius: 0.35rem;
+      background: #f1f5ff;
+      color: var(--accent);
+      font-weight: 660;
+    }
+    .venue time { color: var(--muted); font-weight: 500; }
+    .authors { margin-top: 0.4rem; }
+    .citation { margin-block: 0.25rem 0.55rem; }
+    .citation a { display: inline-block; }
+    .citation a, #about a, .education a { color: var(--accent); }
+    .education ul, #about p { color: var(--muted); }
+    .education .org-heading { align-items: start; }
+    .education .org-heading > .date { align-self: center; }
+    .degree { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0.15rem 0.65rem; margin-top: 0.2rem; }
+    .degree-gpa { color: var(--accent); font-size: 0.8125rem; font-weight: 625; }
+    .degree-honors { white-space: nowrap; }
+    .education ul { margin-top: 0.65rem; margin-inline-start: calc(var(--mark-size) + 0.8rem); }
+    .education li strong { font-weight: 600; }
+    @media (min-width: 46rem) {
+      .meta-roles { position: relative; margin: 0; padding-left: 0; border: 0; }
+      .meta-roles::before {
+        content: "";
+        position: absolute;
+        inset: 0.5rem auto 0.15rem var(--date-width);
+        width: 1px;
+        background: var(--line);
+      }
+      .meta-roles > li, .paper { display: grid; grid-template-columns: var(--date-width) minmax(0, 1fr); gap: 0 1.3rem; }
+      .meta-roles > li::before { left: calc(var(--date-width) - 0.2rem); }
+      .meta-roles > li > :not(.date), .paper > :not(.venue) { grid-column: 2; }
+      .meta-roles .date, .venue { grid-area: 1 / 1; margin: 0; }
+      .venue { align-self: start; }
+      .meta-roles > li { padding-bottom: 1.15rem; }
+    }
+    @media (max-width: 45.999rem) {
+      .content section { display: block; padding-block: 1.35rem; }
+      .section-title { margin-bottom: 0.9rem; }
+    }
+    @media (max-width: 41rem) {
+      .blog-ticker {
+        grid-template-columns: minmax(0, 1fr) auto;
+        grid-template-areas: "label controls" "headlines headlines";
+        column-gap: 0.5rem;
+        padding: 0.1rem 0.65rem 0.5rem;
+      }
+      .ticker-headlines { align-items: start; }
+      .ticker-headlines li { display: block; }
+      .ticker-date { display: inline-block; margin-inline-start: 0.55rem; white-space: nowrap; }
+      .ticker-controls button { min-width: 2.75rem; }
+      .previous summary { display: grid; grid-template-columns: 1fr auto; }
+      .previous summary::after { grid-area: 1 / 2; }
+      .employer-marks { grid-column: 1 / -1; margin-left: 0; }
+    }
+    @media (max-width: 37rem) {
+      .earlier-list .entry-body { margin-left: 0; }
+      .meta .org-heading, .education .org-heading { grid-template-columns: auto minmax(0, 1fr); }
+      .meta .org-heading .date, .education .org-heading .date { grid-column: 2; margin-top: -0.35rem; }
+      .education ul { margin-inline-start: 0; }
+    }
+    @media (max-width: 29rem) {
+      .shell { padding-top: 2rem; }
+      .identity-links { margin-top: 0.65rem; padding-bottom: 0.6rem; }
+      .socials, .section-nav { gap: 0 1rem; }
+    }
+    @media (max-width: 22rem) {
+      .socials, .section-nav { column-gap: 0.45rem; }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="shell wrap">
+    <header class="identity">
+      <h1>Horatiu Lazu</h1>
+      <div class="identity-links">
+        <nav class="socials" aria-label="Elsewhere online">
+          <a href="https://www.linkedin.com/in/horatiulazu/" target="_blank" rel="noopener">LinkedIn</a>
+          <a href="https://github.com/MathBunny" target="_blank" rel="noopener">GitHub</a>
+          <a href="https://scholar.google.ca/citations?user=jB3VfAsAAAAJ&amp;hl=en" target="_blank" rel="noopener">Google Scholar</a>
+          <a href="blog/index.html" target="_blank" rel="noopener">Blog</a>
+          <a href="https://www.youtube.com/channel/UC1x8xbTXmulYknwNDyrBImQ" target="_blank" rel="noopener">YouTube</a>
+          <a href="https://www.strava.com/athletes/6214103" target="_blank" rel="noopener">Strava</a>
+        </nav>
+        <nav class="section-nav" aria-label="On this page">
+          <a href="#experience">Experience</a>
+          <a href="#publications">Publications</a>
+          <a href="#contact">Contact</a>
+        </nav>
+      </div>
+      <aside class="blog-ticker" aria-label="Recent blog posts">
+        <a class="ticker-label" href="blog/index.html">From my personal blog</a>
+        <div class="ticker-controls" hidden>
+          <button class="ticker-rotation" type="button" aria-label="Pause blog headlines">Pause</button>
+          <button class="ticker-next" type="button" aria-label="Next blog headline">Next</button>
+        </div>
+        <ul class="ticker-headlines" role="list">
+          <li class="is-current">
+            <a href="blog/general/2026/11/01/recharge.html">Recharging for a month</a>
+            <time class="ticker-date" datetime="2026-11-01">Nov 1, 2026</time>
+          </li>
+          <li>
+            <a href="blog/general/2026/03/08/japan.html">Visiting Japan (東京マラソンを走る)</a>
+            <time class="ticker-date" datetime="2026-03-08">Mar 8, 2026</time>
+          </li>
+          <li>
+            <a href="blog/general/2025/09/13/girona.html">A week cycling in Girona and Catalonia</a>
+            <time class="ticker-date" datetime="2025-09-13">Sep 13, 2025</time>
+          </li>
+          <li>
+            <a href="blog/general/2024/10/21/smoky.html">Visiting Great Smoky Mountains National Park</a>
+            <time class="ticker-date" datetime="2024-10-21">Oct 21, 2024</time>
+          </li>
+          <li>
+            <a href="blog/general/2024/06/15/mallorca.html">A week cycling in Mallorca and Serra de Tramuntana</a>
+            <time class="ticker-date" datetime="2024-06-15">Jun 15, 2024</time>
+          </li>
+        </ul>
+        <span class="ticker-announcement" aria-live="polite" aria-atomic="true"></span>
+      </aside>
+    </header>
+    <main class="content" id="main" tabindex="-1">
+      <section id="about" aria-labelledby="about-title">
+        <h2 class="section-title" id="about-title">About me</h2>
+        <p>I’m a Staff Software Engineer at Meta specializing in large-scale, data-intensive distributed systems. I lead Meta’s long-term messaging storage strategy for Messenger and Instagram. At the University of Waterloo’s Data Systems Group, I researched autonomous adaptive storage and indexing for dynamic workloads and co-authored papers at the <a href="#publications">VLDB/SIGMOD</a> conferences. Outside work, I like to stay active and read widely on technical topics.</p>
       </section>
-      <!-- Portfolio end -->
-      <!-- Contact end -->
-      <!-- Footer start -->
-      <footer id="footer">
-         <div class="container">
-            <div class="row">
-               <div class="col-sm-12">
-                  <ul class="social-links">
-                     <!-- Get more links? -->
-                     <li><a href="https://www.facebook.com/horatiu.lazu#" class="wow fadeInUp"><i class="fa fa-facebook"></i></a></li>
-                     <li><a href="https://www.youtube.com/channel/UC1x8xbTXmulYknwNDyrBImQ" class="wow fadeInUp" data-wow-delay=".1s"><i class="fa fa-youtube"></i></a></li>
-                     <li><a href="https://github.com/MathBunny" class="wow fadeInUp" data-wow-delay=".4s"><i class="fa fa-github"></i></a></li>
-                     <!-- <li><a href="https://www.strava.com/athletes/6214103" class="wow fadeInUp" data-wow-delay=".2s"><i class="fa fa-bicycle"></i></a></li> -->
-                     <li><a href="https://ca.linkedin.com/in/horatiulazu" class="wow fadeInUp" data-wow-delay=".5s"><i class="fa fa-linkedin"></i></a></li>
-                  </ul>
-                  <p class="copyright">
-                     © 2020 Horatiu Lazu</a>
-                  </p>
-               </div>
+      <section id="experience" aria-labelledby="experience-title">
+        <h2 class="section-title" id="experience-title">Experience</h2>
+        <article class="meta">
+          <div class="org-heading">
+            <!-- Meta mark from https://commons.wikimedia.org/wiki/File:Meta_Platforms_Inc._logo_(cropped).svg -->
+            <span class="org-mark" aria-hidden="true"><img src="assets/images/meta.png" alt="" width="96" height="64"></span>
+            <div>
+              <h3>Meta</h3>
+              <p class="role-location">New York, New York, United States</p>
             </div>
-            <!-- .row -->
-         </div>
-         <!-- .container -->
-      </footer>
-      <!-- Footer end -->
-      <!-- Javascript file for analytics-->
-      <script>
-         (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
-         (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
-         m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
-         })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
-         
-         ga('create', 'UA-74979520-1', 'auto');
-         ga('send', 'pageview');
-         
-      </script>
-      <!-- Javascript Files -->
-      <script src="assets/js/jquery-1.11.1.min.js"></script>
-      <script>
-
-      	// The bug is because you're closing Citadel when opening it the second time from another!
-      	 open_panes = {}
-      	 fnc_map = {}
-		 // companies = ['citadel-coop', 'bluesun-coop', 'bloomberg1-coop', 'bloomberg2-coop', 'yelp-coop', 'uw-ura1'];
-       companies = ['citadel-coop', 'bluesun-coop', 'bloomberg1-coop', 'bloomberg2-coop', 'yelp-coop', 'fb-coop', 'google-coop'];
-		 for (const company of companies) {
-		   	  open_panes[company] = false;   	 	
-		 }
-
-		 fnc_map[companies[0]] = 'CitadelShow';
-		 fnc_map[companies[1]] = 'BluesunShow';
-		 fnc_map[companies[2]] = 'Bloomberg1Show';
-		 fnc_map[companies[3]] = 'Bloomberg2Show';
-		 fnc_map[companies[4]] = 'YelpShow';
-       // fnc_map[companies[5]] = 'URAShow1';
-       fnc_map[companies[5]] = 'FBShow';
-       fnc_map[companies[6]] = 'GoogleShow';
-
-
-         function hideAll() {
-            // $("#uw-ura1").hide();
-            $("#google-coop").hide();
-            $("#fb-coop").hide();
-         	$("#citadel-coop").hide();
-         	$("#yelp-coop").hide();
-         	$("#bloomberg2-coop").hide();
-         	$("#bloomberg1-coop").hide();
-         	$("#bluesun-coop").hide();
-         }
-         
-         hideAll();
-         /*$("#uw-ura1-show").click(() => {
-            const company = 'uw-ura1';
-
-            hideAll();
-            $(`#${company}`).show();
-            if (!open_panes[company]) {
-               $(`#${fnc_map[company]}`).click();
-            }
-
-            open_panes[company] = true;
-         });*/
-
-         $("#google-show").click(() => {
-            const company = 'google-coop';
-
-            hideAll();
-            $(`#${company}`).show();
-            if (!open_panes[company]) {
-               $(`#${fnc_map[company]}`).click();
-            }
-
-            open_panes[company] = true;
-         });
-
-         $("#fb-show").click(() => {
-            const company = 'fb-coop';
-
-            hideAll();
-            $(`#${company}`).show();
-            if (!open_panes[company]) {
-               $(`#${fnc_map[company]}`).click();
-            }
-
-            open_panes[company] = true;
-         });
-
-
-         $("#citadel-show").click(() => {
-         	const company = 'citadel-coop';
-
-         	hideAll();
-         	$(`#${company}`).show();
-         	if (!open_panes[company]) {
-         		$(`#${fnc_map[company]}`).click();
-         	}
-
-         	open_panes[company] = true;
-         });
-         
-         $("#bluesun-show").click(() => {
-         	const company = 'bluesun-coop';
-
-         	hideAll();
-         	$(`#${company}`).show();
-         	if (!open_panes[company]) {
-         		$(`#${fnc_map[company]}`).click();
-         	}
-
-         	open_panes[company] = true;
-         });
-         $("#bloomberg1-show").click(() => {
-         	const company = 'bloomberg1-coop';
-
-         	hideAll();
-         	$(`#${company}`).show();
-         	if (!open_panes[company]) {
-         		$(`#${fnc_map[company]}`).click();
-         	}
-
-         	open_panes[company] = true;
-         });
-         $("#bloomberg2-show").click(() => {
-         	const company = 'bloomberg2-coop';
-
-         	hideAll();
-         	$(`#${company}`).show();
-         	if (!open_panes[company]) {
-         		$(`#${fnc_map[company]}`).click();
-         	}
-
-         	open_panes[company] = true;
-         });
-         $("#yelp-show").click(() => {
-         	const company = 'yelp-coop';
-
-         	hideAll();
-         	$(`#${company}`).show();
-         	if (!open_panes[company]) {
-         		$(`#${fnc_map[company]}`).click();
-         	}
-
-         	open_panes[company] = true;
-         });
-      </script>
-      <script src="assets/bootstrap/js/bootstrap.min.js"></script>
-      <script src="assets/js/jquery.parallax-1.1.3.js"></script>
-      <script src="assets/js/imagesloaded.pkgd.js"></script>
-      <script src="assets/js/jquery.sticky.js"></script>
-      <script src="assets/js/smoothscroll.js"></script>
-      <script src="assets/js/wow.min.js"></script>
-      <script src="assets/js/waypoints.min.js"></script>
-      <script src="assets/js/jquery.cbpQTRotator.js"></script>
-      <script src="assets/js/custom.js"></script>
-      <script src="assets/js/seemore.js"> </script>
-   </body>
+            <span class="date"><time datetime="2021-06">Jun 2021</time>–present</span>
+          </div>
+          <ol class="meta-roles" role="list">
+            <li>
+              <h4>Staff Software Engineer</h4>
+              <span class="date"><time datetime="2024-07">Jul 2024</time>–present</span>
+              <p class="position-group">Messaging Infrastructure - Core Services (E6)</p>
+              <details class="role-details">
+                <summary aria-label="Full description for Staff Software Engineer">Full description</summary>
+                <div class="entry-body">
+                  <p>Technical lead for a multi-year modernization of Meta's messaging storage infrastructure, which supports Messenger and Instagram.</p>
+                  <p>My work focuses on unifying messaging-specific infrastructure with Meta's shared data platforms, improving system efficiency, reliability, and extensibility.</p>
+                  <p class="entry-team">Areas of contribution</p>
+                  <ul>
+                    <li>Long-term technical vision and systems architecture.</li>
+                    <li>Large-scale distributed storage modernization.</li>
+                    <li>Cross-organizational technical leadership.</li>
+                    <li>Storage efficiency, consistency, and latency improvements.</li>
+                    <li>Incremental migration and infrastructure evolution.</li>
+                  </ul>
+                </div>
+              </details>
+            </li>
+            <li>
+              <h4>Senior Software Engineer</h4>
+              <span class="date"><time datetime="2023-01">Jan 2023</time>–<time datetime="2024-06">Jun 2024</time></span>
+              <p class="position-group">Messaging Infrastructure - Core Services (E5)</p>
+              <details class="role-details">
+                <summary aria-label="Full description for Senior Software Engineer">Full description</summary>
+                <div class="entry-body">
+                  <p>Tech Lead for the Messaging Storage team. Responsible for team roadmap, designing/scoping out projects, mentoring junior engineers, and leading workstreams of engineers.</p>
+                </div>
+              </details>
+            </li>
+            <li>
+              <h4>Software Engineer</h4>
+              <span class="date"><time datetime="2021-06">Jun 2021</time>–<time datetime="2023-01">Jan 2023</time></span>
+              <p class="position-group">Messaging Infrastructure - Core Services (E3/E4)</p>
+              <details class="role-details">
+                <summary aria-label="Full description for Software Engineer">Full description</summary>
+                <div class="entry-body">
+                  <p>Design and implementation of the backend C++/Java systems powering Messaging. Member of the 24/7 on-call rotation, solved several critical site-wide outages. Shipped numerous key initiatives and stabilized the team post-layoffs (which led to E3 -&gt; E5 double-promotion in 2022).</p>
+                </div>
+              </details>
+            </li>
+          </ol>
+        </article>
+        <details class="previous">
+          <summary>
+            <span>Earlier experience <span class="date">2016–2021</span></span>
+            <span class="employer-marks" aria-hidden="true">
+              <!-- Waterloo avatar from https://uwaterloo.ca/brand/downloads-and-resources/social-media -->
+              <img src="assets/images/waterloo-avatar.jpg" alt="" width="31" height="31" loading="lazy">
+              <img src="assets/images/google-g.png" alt="" width="31" height="31" loading="lazy">
+              <img src="assets/images/FBLogoCircle.png" alt="" width="31" height="31" loading="lazy">
+              <img src="assets/images/CitadelLogo2.png" alt="" width="31" height="31" loading="lazy">
+              <img src="assets/images/YelpLogo.png" alt="" width="31" height="31" loading="lazy">
+              <img src="assets/images/BloombergLogo.png" alt="" width="31" height="31" loading="lazy">
+              <img class="bluesun-mark" src="assets/images/BluesunLogoLarge.png" alt="" width="31" height="31" loading="lazy">
+            </span>
+          </summary>
+          <ol class="earlier-list" role="list">
+            <li>
+              <div class="org-heading">
+                <span class="org-mark" aria-hidden="true"><img src="assets/images/waterloo-avatar.jpg" alt="" width="38" height="38" loading="lazy"></span>
+                <div>
+                  <h3>University of Waterloo</h3>
+                  <p class="role-name">Undergraduate Research Assistant</p>
+                </div>
+                <span class="date"><time datetime="2021-01">Jan 2021</time>–<time datetime="2021-04">Apr 2021</time></span>
+              </div>
+              <div class="entry-body">
+                <p class="entry-team">Data Systems Group (under Dr. Khuzaima Daudjee)</p>
+                <ul>
+                  <li>Performed research into query arrival forecasting models for an HTAP database system</li>
+                  <li>Implementation and integration of underlying models using C++, Folly, dlib, and LibTorch</li>
+                  <li>Designed thread-safe SPAR forecasting system along with hybrid ensemble approach</li>
+                  <li>Co-authored paper "Proteus: Autonomous Adaptive Storage for Mixed Workloads" (SIGMOD '22)</li>
+                </ul>
+              </div>
+            </li>
+            <li>
+              <div class="org-heading">
+                <span class="org-mark" aria-hidden="true"><img src="assets/images/google-g.png" alt="" width="38" height="38" loading="lazy"></span>
+                <div>
+                  <h3>Google</h3>
+                  <p class="role-name">Software Engineering Intern</p>
+                  <p class="role-location">San Francisco Bay Area</p>
+                </div>
+                <span class="date"><time datetime="2020-05">May 2020</time>–<time datetime="2020-08">Aug 2020</time></span>
+              </div>
+              <div class="entry-body">
+                <p class="entry-team">Firebase SDKs (Remote)</p>
+                <ul>
+                  <li>Built and released bulk user import functionality with custom hashing support in C#</li>
+                  <li>Research, prototyping and design for the next-generation modularized Admin Node.js SDK</li>
+                  <li>Created design docs including API guidelines and comprehensive formal proposals</li>
+                  <li>Large-scale initiative to auto-generate typings from source, refactoring majority of codebase</li>
+                </ul>
+              </div>
+            </li>
+            <li>
+              <div class="org-heading">
+                <span class="org-mark" aria-hidden="true"><img src="assets/images/FBLogoCircle.png" alt="" width="38" height="38" loading="lazy"></span>
+                <div>
+                  <h3>Facebook</h3>
+                  <p class="role-name">Software Engineering Intern</p>
+                  <p class="role-location">Greater Seattle Area</p>
+                </div>
+                <span class="date"><time datetime="2020-01">Jan 2020</time>–<time datetime="2020-04">Apr 2020</time></span>
+              </div>
+              <div class="entry-body">
+                <p class="entry-team">Messenger Real-Time Signaling</p>
+                <ul>
+                  <li>Refactored Multiway Call Signaling API's sync/outbound paths to use a pipelined design</li>
+                  <li>New architecture adds improved control flow, instrumentation via granular steps/engines</li>
+                  <li>Wrapped product logic (i.e., Messenger, Instagram) into newly defined platform constructs</li>
+                  <li>Centralized post-processing logic for messages across delivery mechanisms (i.e., MQTT)</li>
+                </ul>
+              </div>
+            </li>
+            <li>
+              <div class="org-heading">
+                <span class="org-mark" aria-hidden="true"><img src="assets/images/CitadelLogo2.png" alt="" width="38" height="38" loading="lazy"></span>
+                <div>
+                  <h3>Citadel Securities</h3>
+                  <p class="role-name">Software Engineering Intern</p>
+                  <p class="role-location">Greater Chicago Area</p>
+                </div>
+                <span class="date"><time datetime="2019-04">Apr 2019</time>–<time datetime="2019-07">Jul 2019</time></span>
+              </div>
+              <div class="entry-body">
+                <p class="entry-team">Citadel Securities High Frequency / Market-Making Trading Platform</p>
+                <ul>
+                  <li>Developed critical microservice discovery system for the real-time OMS/trading platform</li>
+                  <li>Implemented robust service and client libraries using C++, Boost, Protobuf, gTest, SQL</li>
+                  <li>Enhanced internal libraries (HTTP server, Async TCP frameworks) as part of project</li>
+                  <li>Coordinated across teams in containerizing and deploying common services using Docker</li>
+                </ul>
+              </div>
+            </li>
+            <li>
+              <div class="org-heading">
+                <span class="org-mark" aria-hidden="true"><img src="assets/images/YelpLogo.png" alt="" width="38" height="38" loading="lazy"></span>
+                <div>
+                  <h3>Yelp</h3>
+                  <p class="role-name">Software Engineering Intern</p>
+                  <p class="role-location">San Francisco Bay Area</p>
+                </div>
+                <span class="date"><time datetime="2018-09">Sep 2018</time>–<time datetime="2018-12">Dec 2018</time></span>
+              </div>
+              <div class="entry-body">
+                <p class="entry-team">Infrastructure &amp; Production Engineering</p>
+                <ul>
+                  <li>Developed and productionized scalable cloud metadata inventory system in Python</li>
+                  <li>Created RESTful interface using AWS serverless architecture and Elasticsearch</li>
+                  <li>Designed custom DSL query language and parser for generating advanced requests</li>
+                  <li>Built React dashboard with alternate query language processor and visualization tools</li>
+                </ul>
+              </div>
+            </li>
+            <li>
+              <div class="org-heading">
+                <span class="org-mark" aria-hidden="true"><img src="assets/images/BloombergLogo.png" alt="" width="38" height="38" loading="lazy"></span>
+                <div>
+                  <h3>Bloomberg LP</h3>
+                  <p class="role-name">Software Engineering Intern</p>
+                  <p class="role-location">Greater New York City Area</p>
+                </div>
+                <span class="date"><time datetime="2018-01">Jan 2018</time>–<time datetime="2018-04">Apr 2018</time></span>
+              </div>
+              <div class="entry-body">
+                <p class="entry-team">Core Fixed Income Search</p>
+                <ul>
+                  <li>Enhancements to open-source search platform Apache Solr's cross-collection join in Java</li>
+                  <li>Added ability to join across sharded collections and SolrCloud clusters via ZooKeeper host</li>
+                  <li>Reduced query time on average by 88.7% compared to Streaming Expression’s intersect</li>
+                  <li>Designed middleware integrating service oriented architecture with Solr in Java/C++</li>
+                </ul>
+              </div>
+            </li>
+            <li>
+              <div class="org-heading">
+                <span class="org-mark" aria-hidden="true"><img src="assets/images/waterloo-avatar.jpg" alt="" width="38" height="38" loading="lazy"></span>
+                <div>
+                  <h3>University of Waterloo</h3>
+                  <p class="role-name">Undergraduate Teaching Assistant</p>
+                  <p class="role-location">Waterloo, Ontario, Canada</p>
+                </div>
+                <span class="date"><time datetime="2017-09">Sep 2017</time>–<time datetime="2017-12">Dec 2017</time></span>
+              </div>
+              <div class="entry-body">
+                <ul>
+                  <li>Teaching Assistant for Math 136 (Linear Algebra)</li>
+                </ul>
+              </div>
+            </li>
+            <li>
+              <div class="org-heading">
+                <span class="org-mark" aria-hidden="true"><img src="assets/images/BloombergLogo.png" alt="" width="38" height="38" loading="lazy"></span>
+                <div>
+                  <h3>Bloomberg LP</h3>
+                  <p class="role-name">Software Engineering Intern</p>
+                  <p class="role-location">New York City Metropolitan Area</p>
+                </div>
+                <span class="date"><time datetime="2017-05">May 2017</time>–<time datetime="2017-08">Aug 2017</time></span>
+              </div>
+              <div class="entry-body">
+                <p class="entry-team">Desktop API / Excel Add-In Team</p>
+                <ul>
+                  <li>Developed recommendation engine for Bloomberg Terminal Excel functions in Python</li>
+                  <li>Implemented collaborative filtering approaches using clustering algorithms with scikit-learn</li>
+                  <li>Reduced training time to under 17 minutes by lazily precomputing results per cluster</li>
+                  <li>Built chatbot converting fixed income screening text to Bloomberg Query Language in Node.js</li>
+                </ul>
+              </div>
+            </li>
+            <li>
+              <div class="org-heading">
+                <span class="org-mark" aria-hidden="true"><img class="bluesun-mark" src="assets/images/BluesunLogoLarge.png" alt="" width="38" height="38" loading="lazy"></span>
+                <div>
+                  <h3>Bluesun Inc.</h3>
+                  <p class="role-name">Software Developer Intern</p>
+                  <p class="role-location">Greater Toronto Area, Canada</p>
+                </div>
+                <span class="date"><time datetime="2016-07">Jul 2016</time>–<time datetime="2016-08">Aug 2016</time></span>
+              </div>
+              <div class="entry-body">
+                <p class="entry-team">WealthServ (High-school Internship)</p>
+                <ul>
+                  <li>Developed wrapper for git-tf in C# for Team Foundation Server to Git VCS migration</li>
+                  <li>Adding branch support, parallel processing (up to 70% faster), queuing options</li>
+                </ul>
+              </div>
+            </li>
+          </ol>
+        </details>
+      </section>
+      <section id="publications" aria-labelledby="publications-title">
+        <h2 class="section-title" id="publications-title">Publications</h2>
+        <div class="papers">
+          <article class="paper">
+            <p class="venue">SIGMOD <time datetime="2022">2022</time></p>
+            <h3><a href="https://cs.uwaterloo.ca/~kdaudjee/DaudjeeSIGMOD22.pdf">Proteus: Autonomous Adaptive Storage for Mixed Workloads</a></h3>
+            <p class="authors">Michael Abebe, <strong>Horatiu Lazu</strong>, and Khuzaima Daudjee</p>
+            <p class="citation"><cite>Proceedings of the 2022 International Conference on Management of Data</cite>, pp. 700–714. <a href="https://doi.org/10.1145/3514221.3517834">DOI 10.1145/3514221.3517834</a></p>
+            <p class="paper-description">Proteus is a distributed database that autonomously adapts its storage layout for hybrid transactional and analytical processing (HTAP). In benchmarks against state-of-the-art systems, it improves performance on mixed workloads while remaining competitive with specialized OLAP and OLTP systems on their respective workloads.</p>
+          </article>
+          <article class="paper">
+            <p class="venue">PVLDB <time datetime="2022">2022</time></p>
+            <h3><a href="https://www.vldb.org/pvldb/vol15/p3126-abebe.pdf">Tiresias: Enabling Predictive Autonomous Storage and Indexing</a></h3>
+            <p class="authors">Michael Abebe, <strong>Horatiu Lazu</strong>, and Khuzaima Daudjee</p>
+            <p class="citation"><cite>Proceedings of the VLDB Endowment</cite>, vol. 15, no. 11, pp. 3126–3136. <a href="https://doi.org/10.14778/3551793.3551857">DOI 10.14778/3551793.3551857</a></p>
+            <p class="paper-description">Tiresias estimates how likely data is to be accessed and how long those accesses would take under different storage configurations. It learns online from access histories and observed latencies to guide autonomous changes to storage layouts and indexes.</p>
+          </article>
+        </div>
+      </section>
+      <section class="education" aria-labelledby="education-title">
+        <h2 class="section-title" id="education-title">Education</h2>
+        <div>
+          <div class="org-heading">
+            <span class="org-mark" aria-hidden="true"><img src="assets/images/waterloo-avatar.jpg" alt="" width="38" height="38" loading="lazy"></span>
+            <div>
+              <h3>University of Waterloo</h3>
+              <p class="degree">
+                <span>Bachelor’s degree in Computer Science</span>
+                <span class="degree-gpa">3.96 Major GPA, <span class="degree-honors">Dean’s Honors List</span></span>
+              </p>
+            </div>
+            <span class="date"><time datetime="2016">2016</time>–<time datetime="2021">2021</time></span>
+          </div>
+          <ul>
+            <li>
+              <strong>Faculty of Mathematics National Mathematics Scholarship</strong> - Awarded based on informatics olympiad results, including <a href="https://usaco.org/index.php" target="_blank" rel="noopener">USACO Platinum</a> and Canadian Computing Competition Honour Roll.
+            </li>
+          </ul>
+        </div>
+      </section>
+      <section id="contact" aria-labelledby="contact-title">
+        <h2 class="section-title" id="contact-title">Contact</h2>
+        <p>horatiulazu at gmail.com</p>
+      </section>
+    </main>
+  </div>
+</body>
 </html>
